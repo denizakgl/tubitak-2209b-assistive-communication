@@ -25,15 +25,15 @@ The proposal assigns the foundational application development and TTS integratio
 | I collaborated with Eren Malkoç on basic Flutter code modifications and incremental improvements | My first-hand account of working with the project lead; specific code changes are not independently documented in this repository |
 | I was assigned WP2, WP4 and WP5 responsibilities | Proposal, page 6 |
 | The project was accepted under TÜBİTAK 2209-B | My confirmation; the original proposal alone does not prove acceptance |
-| Official closure approval was pending on 31 October 2026 | Project lead's update relayed by me |
+| TÜBİTAK confirmed approval of the final project report and successful project conclusion on 1 December 2026 | TÜBİTAK BİDEB completion notification dated 1 December 2026; ARBİS record dated 24 December 2026 confirms the support status has ended |
 | A description of the project and my role may be shared within the proposal's scope | Project lead's permission relayed by me |
 | GoKid is a separate product outside this TÜBİTAK project | Project lead's clarification relayed by me |
 
-No completed test logs, defect records, feature-level contribution records or final acceptance documents were supplied for this portfolio. The absence of those records here is not a claim that the team performed no work; it limits which completed activities this repository can substantiate.
+No completed test logs, defect records, feature-level contribution records or copy of the final project report are published in this portfolio. The absence of those records here is not a claim that the team performed no work; it limits which completed activities this repository can substantiate.
 
 ## Portfolio wording
 
-> Participated in a TÜBİTAK 2209-B–accepted assistive communication research project, collaborating with project lead Eren Malkoç on basic Flutter code modifications and incremental improvements. The project proposal also assigned responsibilities in functional testing, user-feedback evaluation, and final refinement. Official project closure approval was pending as of 31 October 2026.
+> Participated in a TÜBİTAK 2209-B–accepted assistive communication research project, collaborating with project lead Eren Malkoç on basic Flutter code modifications and incremental improvements. The project proposal also assigned responsibilities in functional testing, user-feedback evaluation, and final refinement. TÜBİTAK confirmed successful project conclusion on 1 December 2026.
 
 This description reflects my first-hand experience making basic Flutter code modifications alongside the project lead. It does not imply independent ownership of complete application features, Firebase integration, software architecture, completed testing activities, or measurable product outcomes.
 
@@ -43,6 +43,5 @@ The record can be made more specific when the following are available:
 
 - Concrete descriptions of activities I actually performed, with approximate dates and an appropriate supporting record or team confirmation.
 - A verified description of the team's implemented feature and technology scope.
-- Official closure confirmation, when issued.
 
 Any supporting evidence would first need review for publication permission and removal of private data. The illustrative test scenarios in [testing-approach.md](testing-approach.md) were prepared on 31 October 2026 for this portfolio; they are not evidence of earlier test execution.

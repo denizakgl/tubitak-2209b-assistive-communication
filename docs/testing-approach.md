@@ -36,4 +36,4 @@ Actual end-user studies would require a suitable protocol, agreed consent and da
 
 ## Evidence limits
 
-No application build or source code was available for this portfolio review. Consequently, this repository reports no executed test count, pass rate, defect-reduction percentage, accessibility score or validated user outcome. Program acceptance and pending closure are tracked separately in the [project status](../README.md#project-status).
+No application build or source code was available for this portfolio review. Consequently, this repository reports no executed test count, pass rate, defect-reduction percentage, accessibility score or validated user outcome. Program acceptance and confirmed project conclusion are documented separately in the [project status](../README.md#project-status).

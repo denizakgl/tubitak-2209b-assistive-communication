@@ -2,7 +2,7 @@
 
 [Back to the project](../README.md)
 
-This document summarizes the **proposed research method** in the 2024/1 application. It does not certify completed development, deployment or evaluation. The project was accepted under TÜBİTAK 2209-B; official closure approval remains pending as of 31 October 2026, according to the participant's update based on communication with the project lead.
+This document summarizes the **proposed research method** in the 2024/1 application. It does not certify completed development, deployment or evaluation. The project was accepted under TÜBİTAK 2209-B, and TÜBİTAK confirmed on 1 December 2026 that its final report had been approved and the project successfully concluded.
 
 ## User needs and scope
 

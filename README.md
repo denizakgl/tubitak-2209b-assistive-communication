@@ -2,7 +2,7 @@
 
 Research participation portfolio for a collaborative mobile communication project at **Manisa Celal Bayar University**, accepted under **TÜBİTAK 2209-B**, 2024/1 application cycle.
 
-**Status as of 31 October 2026:** accepted under the program; official project closure approval is pending, according to the project lead's update relayed by Devran Deniz Akgül. This status does not establish completed implementation or final approval of the research results.
+**Project status: Successfully completed.** On 1 December 2026, TÜBİTAK confirmed that the final project report had been approved and the project successfully concluded.
 
 **Repository type:** research documentation and personal role record. **My role:** project participant who collaborated on basic Flutter code improvements, with proposal-assigned testing and feedback responsibilities.
 
@@ -85,7 +85,7 @@ The work-package responsibilities are based on the original project proposal. My
 ## Project Status
 
 - **Accepted under TÜBİTAK 2209-B**, 2024/1 application cycle, as confirmed by the repository owner.
-- **Official closure approval pending as of 31 October 2026**, based on the project lead's update.
+- **Successfully concluded**, as confirmed by the TÜBİTAK BİDEB project completion notification dated 1 December 2026. The ARBİS record dated 24 December 2026 lists the support status as ended.
 - Final implementation scope, executed test results and research outcomes are not verified by the materials published here.
 
 The project lead has clarified that **GoKid is a separate product developed for an association outside this TÜBİTAK project**. It is not presented here as a project deliverable or as my software development work.
