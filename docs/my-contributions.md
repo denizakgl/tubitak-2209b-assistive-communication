@@ -2,9 +2,9 @@
 
 [Back to the project](../README.md)
 
-**Devran Deniz Akgül | Project Participant | Basic Flutter Code Contributions | Testing and Feedback Responsibilities**
+**Devran Deniz Akgül — Project team member**
 
-I participated in the TÜBİTAK 2209-B project at Manisa Celal Bayar University. I collaborated with project lead Eren Malkoç on basic Flutter code modifications and incremental improvements. This document distinguishes my personally reported development contributions from responsibilities assigned in the original research proposal.
+I participated in the TÜBİTAK 2209-B project at Manisa Celal Bayar University. I collaborated with project lead Eren Malkoç on basic Flutter code modifications and incremental improvements. The work packages below describe my assigned responsibilities in the proposal, separately from the Flutter changes I made with the project lead.
 
 ## Assignments in the proposal
 
@@ -18,24 +18,22 @@ Page 6 names me in three work packages:
 
 The proposal assigns the foundational application development and TTS integration to Eren Malkoç and Ferhat Baydır. Work-package membership must not be interpreted as authorship of those components.
 
-## Confirmed facts and remaining evidence
+## Project records and my contributions
 
 | Statement | Basis |
 | --- | --- |
-| I collaborated with Eren Malkoç on basic Flutter code modifications and incremental improvements | My first-hand account of working with the project lead; specific code changes are not independently documented in this repository |
+| I collaborated with Eren Malkoç on basic Flutter code modifications and incremental improvements | My experience working with Eren; the individual code changes are not published here |
 | I was assigned WP2, WP4 and WP5 responsibilities | Proposal, page 6 |
-| The project was accepted under TÜBİTAK 2209-B | My confirmation; the original proposal alone does not prove acceptance |
+| The project was accepted under TÜBİTAK 2209-B | I confirmed the acceptance; the proposal itself only describes the planned work |
 | TÜBİTAK confirmed approval of the final project report and successful project conclusion on 1 December 2026 | TÜBİTAK BİDEB completion notification dated 1 December 2026; ARBİS record dated 24 December 2026 confirms the support status has ended |
-| A description of the project and my role may be shared within the proposal's scope | Project lead's permission relayed by me |
-| GoKid is a separate product outside this TÜBİTAK project | Project lead's clarification relayed by me |
+| A description of the project and my role may be shared within the proposal's scope | The project lead gave me permission to share this description |
+| GoKid is a separate product outside this TÜBİTAK project | The project lead clarified this |
 
-No completed test logs, defect records, feature-level contribution records or copy of the final project report are published in this portfolio. The absence of those records here is not a claim that the team performed no work; it limits which completed activities this repository can substantiate.
+I have not published completed test logs, defect records, feature-level contribution records or the final project report here. This repository therefore does not document everything the team accomplished.
 
-## Portfolio wording
+## Summary of my role
 
-> Participated in a TÜBİTAK 2209-B–accepted assistive communication research project, collaborating with project lead Eren Malkoç on basic Flutter code modifications and incremental improvements. The project proposal also assigned responsibilities in functional testing, user-feedback evaluation, and final refinement. TÜBİTAK confirmed successful project conclusion on 1 December 2026.
-
-This description reflects my first-hand experience making basic Flutter code modifications alongside the project lead. It does not imply independent ownership of complete application features, Firebase integration, software architecture, completed testing activities, or measurable product outcomes.
+I was a team member, not the project lead. My direct development contribution was basic Flutter code changes and incremental improvements alongside Eren. Testing, feedback evaluation and final refinement were also assigned to me in the proposal. I am not claiming independent ownership of complete features, Firebase integration or system architecture, or presenting completed individual testing or measured project outcomes here.
 
 ## Future updates
 

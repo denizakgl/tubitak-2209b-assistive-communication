@@ -4,7 +4,7 @@ Research participation portfolio for a collaborative mobile communication projec
 
 **Project status: Successfully completed.** On 1 December 2026, TÜBİTAK confirmed that the final project report had been approved and the project successfully concluded.
 
-**Repository type:** research documentation and personal role record. **My role:** project participant who collaborated on basic Flutter code improvements, with proposal-assigned testing and feedback responsibilities.
+**My role:** I was a member of the project team, working with project lead Eren Malkoç on basic Flutter code improvements. The research proposal also assigned me testing and feedback responsibilities. This repository documents my participation, not the application itself.
 
 ## Project Overview
 
@@ -68,7 +68,7 @@ Page 6 of the proposal assigns me the following work:
 | WP4: Advanced features | Shared assignment with Ferhat Baydır for the work package covering notifications and personalized content upload | Months 10-11 |
 | WP5: Final testing and refinement | Shared assignment with Eren Malkoç and Ferhat Baydır for end-user testing and final adjustments | Month 12 |
 
-I collaborated with project lead Eren Malkoç on basic Flutter code modifications and incremental improvements. The project proposal also assigned me responsibilities in functional testing, user-feedback evaluation, and final refinement. These assignments do not establish that I independently implemented complete features or completed every planned testing activity. See the [role record and evidence boundaries](docs/my-contributions.md).
+I collaborated with project lead Eren Malkoç on basic Flutter code modifications and incremental improvements. The project proposal also assigned me responsibilities in functional testing, user-feedback evaluation, and final refinement. These were planned responsibilities, not a record of completed individual tasks. See [my contributions](docs/my-contributions.md) for details.
 
 ## Team and Academic Context
 
@@ -80,11 +80,11 @@ This was a collaborative undergraduate research project within the TÜBİTAK 220
 | Ferhat Baydır | Team member; application development and TTS with Eren; advanced features with Devran; final testing with the team |
 | Devran Deniz Akgül | Project participant; collaborated with Eren Malkoç on basic Flutter code modifications and improvements; proposal-assigned functional testing, feedback evaluation, and shared advanced-feature and final-testing responsibilities |
 
-The work-package responsibilities are based on the original project proposal. My basic Flutter code contributions are described based on my direct participation alongside Eren Malkoç. These contributions do not imply independent ownership of application features or the complete codebase.
+The work-package assignments come from the original research proposal. My account of the Flutter changes is based on my own work with Eren. I was a team member, not the project lead or the sole developer.
 
 ## Project Status
 
-- **Accepted under TÜBİTAK 2209-B**, 2024/1 application cycle, as confirmed by the repository owner.
+- **Accepted under TÜBİTAK 2209-B**, 2024/1 application cycle. The acceptance record is not published here.
 - **Successfully concluded**, as confirmed by the TÜBİTAK BİDEB project completion notification dated 1 December 2026. The ARBİS record dated 24 December 2026 lists the support status as ended.
 - Final implementation scope, executed test results and research outcomes are not verified by the materials published here.
 
@@ -92,15 +92,15 @@ The project lead has clarified that **GoKid is a separate product developed for 
 
 ## Source Code Availability
 
-This is a personal research participation portfolio. Application source code is not included, and the repository owner does not hold a source-code copy for publication. There are no installation instructions or runnable application releases.
+This repository documents my participation in the research project. As a team member, I do not have a copy of the application's source code that I can publish. There are no installation instructions or runnable application releases here.
 
-The project lead has permitted a portfolio description of the project and my role within the proposal's scope. This repository contains original summaries and an original conceptual diagram. It excludes the original research proposal PDF, third-party diagrams and assets, private technical details, and real user data.
+The project lead gave me permission to describe the project and my role within the scope of the proposal. This repository contains original summaries and an original conceptual diagram. It excludes the original research proposal PDF, third-party diagrams and assets, private technical details, and real user data.
 
 ## Documentation
 
 | File | Purpose |
 | --- | --- |
 | [Methodology](docs/methodology.md) | Proposed scope, work packages, risks and expected outputs |
-| [My contributions](docs/my-contributions.md) | Documented assignments, confirmed role limits and source basis |
+| [My contributions](docs/my-contributions.md) | My contributions and assigned responsibilities |
 | [Testing approach](docs/testing-approach.md) | Illustrative scenarios prepared for this portfolio; no execution results |
 
