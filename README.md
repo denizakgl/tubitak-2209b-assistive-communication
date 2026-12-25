@@ -4,7 +4,7 @@ Research participation portfolio for a collaborative mobile communication projec
 
 **Project status: Successfully completed.** On 1 December 2026, TÜBİTAK confirmed that the final project report had been approved and the project successfully concluded.
 
-**My role:** I was a member of the project team, working with project lead Eren Malkoç on basic Flutter code improvements. The research proposal also assigned me testing and feedback responsibilities. This repository documents my participation, not the application itself.
+**My role:** Student Project Partner. I collaborated with project lead Eren Malkoç on basic Flutter code modifications and incremental improvements. The research proposal also assigned me responsibilities in functional testing, user feedback evaluation, and final refinement.
 
 ## Project Overview
 
@@ -58,7 +58,7 @@ Read the [methodology and proposal timeline](docs/methodology.md) and the [illus
 
 ## My Role and Responsibilities
 
-**Devran Deniz Akgül - project participant; assigned testing and feedback responsibilities.**
+**Devran Deniz Akgül — Student Project Partner**
 
 Page 6 of the proposal assigns me the following work:
 
@@ -68,7 +68,7 @@ Page 6 of the proposal assigns me the following work:
 | WP4: Advanced features | Shared assignment with Ferhat Baydır for the work package covering notifications and personalized content upload | Months 10-11 |
 | WP5: Final testing and refinement | Shared assignment with Eren Malkoç and Ferhat Baydır for end-user testing and final adjustments | Month 12 |
 
-I collaborated with project lead Eren Malkoç on basic Flutter code modifications and incremental improvements. The project proposal also assigned me responsibilities in functional testing, user-feedback evaluation, and final refinement. These were planned responsibilities, not a record of completed individual tasks. See [my contributions](docs/my-contributions.md) for details.
+I collaborated with project lead Eren Malkoç on basic Flutter code modifications and incremental improvements. The project proposal also assigned me responsibilities in functional testing, user-feedback evaluation, and final refinement. See [my contributions](docs/my-contributions.md) for details.
 
 ## Team and Academic Context
 
@@ -78,9 +78,9 @@ This was a collaborative undergraduate research project within the TÜBİTAK 220
 | --- | --- |
 | Eren Malkoç | Project lead; application development and TTS with Ferhat; interface refinement; final testing with the team |
 | Ferhat Baydır | Team member; application development and TTS with Eren; advanced features with Devran; final testing with the team |
-| Devran Deniz Akgül | Project participant; collaborated with Eren Malkoç on basic Flutter code modifications and improvements; proposal-assigned functional testing, feedback evaluation, and shared advanced-feature and final-testing responsibilities |
+| Devran Deniz Akgül | Student Project Partner; collaborated with Eren Malkoç on basic Flutter code modifications and improvements; proposal-assigned functional testing, feedback evaluation, and shared advanced-feature and final-testing responsibilities |
 
-The work-package assignments come from the original research proposal. My account of the Flutter changes is based on my own work with Eren. I was a team member, not the project lead or the sole developer.
+The work-package assignments come from the original research proposal. My account of the Flutter changes is based on my own work with Eren.
 
 ## Project Status
 

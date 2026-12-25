@@ -2,7 +2,7 @@
 
 [Back to the project](../README.md)
 
-**Devran Deniz Akgül — Project team member**
+**Devran Deniz Akgül — Student Project Partner**
 
 I participated in the TÜBİTAK 2209-B project at Manisa Celal Bayar University. I collaborated with project lead Eren Malkoç on basic Flutter code modifications and incremental improvements. The work packages below describe my assigned responsibilities in the proposal, separately from the Flutter changes I made with the project lead.
 
@@ -16,7 +16,7 @@ Page 6 names me in three work packages:
 | WP4, months 10-11 | Shared responsibility with Ferhat Baydır for a work package covering notifications and personalized content upload | Participation was planned in this area; the document does not separate individual implementation tasks |
 | WP5, month 12 | End-user testing and final refinement with Eren Malkoç and Ferhat Baydır | An assigned role in final evaluation; no claim of completed tests or release approval |
 
-The proposal assigns the foundational application development and TTS integration to Eren Malkoç and Ferhat Baydır. Work-package membership must not be interpreted as authorship of those components.
+The proposal assigns the foundational application development and TTS integration to Eren Malkoç and Ferhat Baydır.
 
 ## Project records and my contributions
 
@@ -33,7 +33,7 @@ I have not published completed test logs, defect records, feature-level contribu
 
 ## Summary of my role
 
-I was a team member, not the project lead. My direct development contribution was basic Flutter code changes and incremental improvements alongside Eren. Testing, feedback evaluation and final refinement were also assigned to me in the proposal. I am not claiming independent ownership of complete features, Firebase integration or system architecture, or presenting completed individual testing or measured project outcomes here.
+As a Student Project Partner, I collaborated with project lead Eren Malkoç on basic Flutter code modifications and incremental improvements. The research proposal also assigned me responsibilities in functional testing, user feedback evaluation, and final refinement.
 
 ## Future updates
 
